@@ -1,0 +1,84 @@
+9/9/25
+
+display:flex-it is used to convert block level elements to inline elements
+align-items:It is used to arrange the elements in vertical direction
+justify-content:It is used to arrange elements in horizontal direction
+
+
+
+
+font awsome.com   -paste into the tag
+font awsome cdn link -paste before the style tag
+Google Fonts
+Search Google SVG
+
+
+For Task Website - 
+
+https://www.frontendmentor.io/challenges
+
+
+th-use to provide heading to the table
+    and it will automatically bold the text and 
+    arrange it in center 
+
+td-
+
+
+to create qr-
+go to qr server
+ https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=Example 
+
+
+
+ iframe for video:
+ - go to youtube - share -copy embedded
+
+
+for maps:
+- go to map - select location - share -copy embedded
+
+
+for formatting 
+alt+shift+f
+
+
+#CSS
+
+-It is used to make our webpage attractive or represemtative
+-It was developed by Håkon Wium Lie
+-To create a css file we will use .css extension
+
+We can provide css in 3 Ways
+1.Inline CSs(using style Attribute)
+2.Internal Css(Using Style Tag)
+3.External Css(Using css File)
+
+Inline css > Internal Css > External Css
+
+Selectors-
+    -It is used to target the elements
+    -we have 5 Types of Selectors:
+
+    1.SImple Selector
+    2.Combinator Selector
+    3.Pseudo Code Selector
+    4.Pseudo element Selector
+    5.Attrobute Selector    
+
+    1.Simple Selector
+        1)id(#)
+        2)class(.)
+        3)Tagname
+        4)Grouping Selector(,)
+        5)Universal Selector(*)
+
+    2.Combinator Selector
+        1)Descendent Selector()
+        2)Child Selector(>)
+        3)Adjacent Sibling Selector(+)
+        4)General Sibling Selector(~)
+
+
+
+        type=animate.css

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #d8eafa;
+        }
+        #container {
+            height: 360px;
+            width: 400px;
+            background-color: white;
+            margin:200px auto;
+            border-radius: 10px;
+            
+        }
+        
+
+        input,button{
+            height: 52px;
+            width: 360px;
+            margin-top: 30px;
+            margin-left: 20px;
+            border-radius: 10px;
+            border: 1px solid gray;
+        }
+
+        input:hover{
+            border: 2px solid red;
+            /* transition: 0.1s;
+            transform: rotatez(720deg); */
+        }
+        input::placeholder{
+            padding-left: 30px;
+            font-size: 16px;
+            color: #0606a5;
+            
+        }
+        #loginbtn{
+            background-color: blue;
+            color: white;
+            font-size: 20px;
+        }
+        #loginbtn:hover{
+            background-color: #6161e8;
+        }
+        #createaccount{
+            background-color: green;
+            color: white;
+            font-size: 20px;
+        }
+        #createaccount:hover{
+            background-color: #2caa2c;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <form action="">
+
+            <input type="text"  placeholder="Email Address or Phone Number" id="">
+            <input type="password"  placeholder="Password" id="">
+            
+            
+            <button id="loginbtn">Login</button>
+            <button id="createaccount">Create New Account</button>
+
+
+        </form>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        #container {
+            height: 500px;
+            width: 500px;
+            border: 2px solid black;
+            margin-left: 200px;
+            margin-top: 200px;
+
+        }
+
+        #form1 {
+            height: 40px;
+            width: 100%;
+            background-color: skyblue;
+            display: flex;
+            justify-content: center;
+        }
+
+        .f1 {
+            align-items: center;
+            justify-self: cen;
+        }
+
+        label {
+            margin-left: 50px;
+            width: 20px;
+        }
+
+        input {
+            margin-left: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <form action="">
+            <div id="form1">
+                <h2>Registration Form</h2>
+            </div>
+            <br>
+            <label for="firstname">First Name</label>
+            <input type="text" name="firstname" id="firstname" class="f1" required>
+            <br><br>
+
+            <label for="lastname">Last Name</label>
+            <input type="text" name="lastname" id="lastname" class="f1" required>
+            <br><br>
+
+            <label for="">Gender</label>
+            <input type="radio" name="gender" id="" class="f1" value="Male">
+            <label for="">Male</label>
+            <input type="radio" name="gender" id="" class="f1" value="Female">
+            <label for="">Female</label>
+            <br><br>
+
+            <label for="">Address</label>
+            <textarea name="Address" id="" rows="5" class="f1"></textarea>
+            <br><br>
+
+            <label for="">Country</label>
+            <select name="" id="" class="f1">
+                <option value="">India</option>
+                <option value="">US</option>
+                <option value="">UK</option>
+                <option value="">DUBAI</option>
+            </select>
+            <br><br>
+
+            <label for="mono">Mobile No</label>
+            <input type="text" name="" id="" class="f1">
+            <br><br>
+
+            <label for="">Email</label>
+            <input type="email" name="email" id="" class="f1">
+            <br><br>
+
+            <label for="">Password</label>
+            <input type="password" name="pass" id="" class="f1">
+            <br><br>
+            <label for="">Confirm Password</label>
+            <input type="password" name="pass" id="" class="f1">
+            <br><br>
+
+            <input type="submit" name="" id="">
+            <input type="reset" name="" id="">
+
+        </form>
+    </div>
+
+</body>
+
+</html>
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        #container {
+            width: 500px;
+            border: 2px solid black;
+            margin: 50px auto;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        #form1 {
+            height: 40px;
+            width: 100%;
+            background-color: skyblue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            width: 150px; /* fixed width for labels */
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            flex: 1; /* input takes remaining space */
+            padding: 5px;
+        }
+
+        .form-actions {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .form-actions input {
+            padding: 8px 15px;
+            margin: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <form action="">
+            <div id="form1">
+                <h2>Registration Form</h2>
+            </div>
+
+            <div class="form-group">
+                <label for="firstname">First Name</label>
+                <input type="text" name="firstname" id="firstname" required>
+            </div>
+
+            <div class="form-group">
+                <label for="lastname">Last Name</label>
+                <input type="text" name="lastname" id="lastname" required>
+            </div>
+
+            <div class="form-group">
+                <label>Gender</label>
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female" style="margin-left:10px;"> Female
+            </div>
+
+            <div class="form-group">
+                <label for="address">Address</label>
+                <textarea name="Address" id="address" rows="4"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="country">Country</label>
+                <select id="country">
+                    <option value="">India</option>
+                    <option value="">US</option>
+                    <option value="">UK</option>
+                    <option value="">Dubai</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="mono">Mobile No</label>
+                <input type="text" id="mono">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email">
+            </div>
+
+            <div class="form-group">
+                <label for="pass">Password</label>
+                <input type="password" name="pass" id="pass">
+            </div>
+
+            <div class="form-group">
+                <label for="cpass">Confirm Password</label>
+                <input type="password" name="cpass" id="cpass">
+            </div>
+
+            <div class="form-actions">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </div>
+
+        </form>
+    </div>
+</body>
+
+</html> -->
