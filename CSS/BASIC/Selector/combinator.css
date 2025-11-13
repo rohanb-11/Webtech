@@ -1,0 +1,24 @@
+#gp #c1 {
+    background-color: green;
+}
+
+#gp>#parent>#c1 {
+    background-color: red;
+}
+
+#gp>#parent>#c1+#c2{
+    background-color: yellow;
+}
+
+#gp>#parent>#c1~#c3{
+    background-color: green;
+}
+
+#container>#c1 img{
+    height: 300px;
+    width: 300px;
+}
+#container>#c2 img{
+    height: 400px;
+    width: 400px;
+}

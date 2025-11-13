@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        nav {
+            position: absolute;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            /* background-color: aqua; */
+            width: 100%;
+            /* height: 100px; */
+            z-index: 1;
+        }
+
+        #nav {
+            height: 85px;
+            width: 90%;
+            margin-left: 80px;
+            /* background-color: red; */
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 2px solid white;
+        }
+
+        #nav1 {
+            height: 85px;
+            flex-basis: 45%;
+            /* background-color: yellow; */
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
+        #nav2 {
+            height: 85px;
+            flex-basis: 15%;
+            /* background-color: green; */
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        #container {
+            position: relative;
+            height: 110vh;
+            width: 100%;
+            background-image: url('../BMW/Asset/bag_img.webp');
+        }
+
+        #container>a>button {
+            position: relative;
+            top: 480px;
+            left: 100px;
+            height: 50px;
+            width: 200px;
+            background-color: #1c69d4;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        #container>a>button:hover {
+            background-color: #0a5df6;
+            cursor: pointer;
+        }
+
+        #container>#call {
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: fixed;
+            top: 530px;
+            left: 1400px;
+            z-index: 2;
+            box-shadow: 3px 3px 4px;
+        }
+
+        #container>#call>svg:hover {
+            fill: blue;
+            
+        }
+
+        #section1 {
+            height: 400px;
+            width: 100%;
+            /* background-color: red; */
+            text-align: center;
+            padding-top: 30px;
+
+
+        }
+
+        #section1>h1 {
+            text-align: center;
+            font-family: "Open Sans", sans-serif;
+            font-weight: 200;
+        }
+
+        #sec {
+            display: flex;
+            justify-content: space-evenly;
+            margin-top: 30px;
+        }
+
+        #section1>#sec>.b {
+            height: 250px;
+            width: 450px;
+            /* background-color: green; */
+        }
+
+        #section1>#sec>.b>#search_know {
+            height: 50px;
+            width: 180px;
+            border: 1px solid black;
+            background: none;
+            color: black;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 5px;
+        }
+
+        #section1>#sec>.b>#search_know:hover {
+            border: 2px solid black;
+        }
+
+        #section1>#sec>.b {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        #section2 {
+            height: 650px;
+            width: 1496px;
+            /* background-color: red; */
+        }
+
+        #section2>video {
+            height: 650px;
+            width: 1500px;
+            object-fit: cover;
+        }
+
+        #section2>#content {
+            position: relative;
+            height: 400px;
+            width: 400px;
+            /* background-color: red; */
+            display: flex;
+            flex-direction: column;
+            color: white;
+            align-items: leftx;
+            justify-content: space-between;
+            top: -400px;
+            left: 100px;
+        }
+
+        #section2>#content>h1 {
+            font-size: 300px;
+            position: relative;
+            top: -90px;
+        }
+
+        #section2>#content>h4 {
+            font-size: 25px;
+            letter-spacing: 5px;
+            /* line-spacing:2px; */
+        }
+
+        #section2>#content>#skip {
+            position: absolute;
+            height: 50px;
+            width: 190px;
+            background-color: blue;
+            color: White;
+            border: none;
+            border-radius: 5px;
+            top: 300PX;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #section2>#content>h2 {
+            font-size: 25px;
+            position: absolute;
+            top: 260px;
+        }
+
+        /* Section 3 */
+
+
+        #section3 {
+            height: 500px;
+            width: 1496px;
+            /* background-color: red; */
+            margin-top: 40px;
+        }
+
+        #section3>#content {
+            height: 300px;
+            width: 550px;
+            /* background-color: red; */
+            color: white;
+            position: relative;
+            top: -230px;
+            left: 100px;
+
+        }
+
+        #section3>#content>h2 {
+            font-size: 30px;
+        }
+
+        #section3>#content>h4 {
+            font-size: 20px;
+            letter-spacing: 7px;
+        }
+
+        #section3>#content>#skip {
+            position: relative;
+            top: 30px;
+            height: 50px;
+            width: 330px;
+            /* background-color: blue; */
+            color: White;
+            border: none;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid white;
+        }
+
+        /* section 4 */
+
+        #section4 {
+            height: 500px;
+            width: 1496px;
+            /* background-color: red; */
+            margin-top: 40px;
+        }
+
+        #section4>#content {
+            position: relative;
+            height: 400px;
+            width: 400px;
+            /* background-color: red; */
+            display: flex;
+            flex-direction: column;
+            color: white;
+            align-items: leftx;
+            justify-content: space-between;
+            top: -400px;
+            left: 100px;
+        }
+
+        #section4>#content>h1 {
+            font-size: 300px;
+            position: relative;
+            top: -90px;
+        }
+
+        #section4>#content>h4 {
+            font-size: 25px;
+            letter-spacing: 5px;
+            /* line-spacing:2px; */
+        }
+
+        #section4>#content>#skip {
+            position: absolute;
+            height: 50px;
+            width: 330px;
+            /* background-color: blue; */
+            color: White;
+            border: none;
+            border-radius: 5px;
+            top: 300PX;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid white;
+        }
+
+        #section4>#content>h2 {
+            font-size: 25px;
+            position: absolute;
+            top: 260px;
+        }
+
+        /* section5 */
+
+        #section5 {
+            height: 500px;
+            width: 1496px;
+            /* background-color: red; */
+            margin-top: 40px;
+        }
+
+        #section5>#content {
+            position: relative;
+            height: 400px;
+            width: 500px;
+            /* background-color: red; */
+            display: flex;
+            flex-direction: column;
+            color: white;
+            align-items: leftx;
+            justify-content: space-between;
+            top: -400px;
+            left: 100px;
+        }
+
+        #section5>#content>h1 {
+            font-size: 300px;
+            position: relative;
+            top: -130px;
+        }
+
+        #section5>#content>h4 {
+            font-size: 25px;
+            letter-spacing: 5px;
+            position: relative;
+            top: -50px;
+            /* line-spacing:2px; */
+        }
+
+        #section5>#content>#skip {
+            position: absolute;
+            height: 50px;
+            width: 330px;
+            /* background-color: blue; */
+            color: White;
+            border: none;
+            border-radius: 5px;
+            top: 300PX;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid white;
+        }
+
+        #section5>#content>h2 {
+            font-size: 25px;
+            position: absolute;
+            top: 230px;
+        }
+
+        /* section6 */
+
+        #section6 {
+            height: 500px;
+            width: 1496px;
+            /* background-color: red; */
+            margin-top: 50px;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        #section6>#part1 img {
+            height: 510px;
+            width: 765px;
+
+        }
+
+        #section6>#content {
+            position: relative;
+            top: 150px;
+            right: 60px;
+            display: flex;
+            flex-direction: column;
+            /* align-items: center; */
+            /* background-color: red; */
+            justify-content: space-around;
+            height: 200px;
+            width: 500px;
+
+        }
+
+        #section6>#content p {
+            font-size: 20px;
+        }
+
+        #section6>#content>svg {
+            position: relative;
+            top: -32px;
+            left: 90px;
+        }
+
+        footer {
+            margin-top: 100px;
+            background-color: rgb(243, 240, 240);
+            width: 100%;
+            height: 850px;
+            margin-bottom: 50px;
+        }
+
+        footer>#section1 {
+            height: 80px;
+            width: 100%;
+            /* background-color: green; */
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            border-bottom: 1px solid #b5b3b3;
+        }
+
+        footer>#section1>#part1 {
+            display: flex;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            position: relative;
+            right: 150px;
+            top: -20px;
+        }
+
+        footer>#section1>#part1 img {
+            height: 80px;
+            width: 80px;
+            position: relative;
+            top: 4px;
+        }
+
+        footer>#section1>#part1 p {
+            font-size: 18px;
+            padding-left: 30px;
+            position: relative;
+            top: 5px;
+        }
+
+        footer>#section1>#part2 {
+            display: flex;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            position: relative;
+            left: 30px;
+            top: -15px;
+        }
+
+        footer>#section1>#part2 button {
+            font-size: 18px;
+            background: none;
+            border: none;
+            padding-right: 10px;
+
+        }
+
+        footer>#section2 {
+            display: flex;
+            justify-content: space-evenly;
+            position: absolute;
+            left: -100px;
+        }
+
+        footer>#section2>#box1>ul {
+            margin-top: 30px;
+        }
+
+        footer>#section2>#box2>ul {
+            margin-top: 30px;
+        }
+
+        footer>#section2>#box3>ul {
+            margin-top: 30px;
+        }
+
+        ul>li {
+            margin-top: 15px;
+            font-size: 18px;
+        }
+
+        footer>#section2>#box1>h1 {
+            margin-top: 20px;
+        }
+
+        footer>#section2>#box2>h1 {
+            margin-top: 20px;
+        }
+
+        footer>#section2>#box3>h1 {
+            margin-top: 20px;
+        }
+        footer>#section3{
+            height: 50px;
+            width: 100%;
+            /* background-color: red; */
+            position: relative;
+            top: 600px;
+            border-bottom: 1px solid #b5b3b3;
+        }
+        footer>#section3>#logo{
+            position: absolute;
+            left: 1200px;
+            font-size: 20px;
+        }
+        footer>#section3>#logo i{
+            margin-left: 20px;
+        }
+        footer>#section4{
+            position:relative;
+            top: 580px;
+            left: 50px;
+            height: 50px;
+            width: 55%;
+            /* background-color: red; */
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div id="nav">
+            <div id="nav1">
+                <img src="../BMW/Asset/bmw_logo.svg" alt="">
+                <div><a href="">All Models</a></div>
+                <div><a href="">Electric</a></div>
+                <div><a href="">Visit Online Shop</a>
+                    <!-- <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                        fill="#FFFFFF">
+                        <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z" />
+                    </svg> -->
+                </div>
+                <div><a href="">More BMW</a>
+                    <!-- <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                        fill="#FFFFFF">
+                        <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z" />
+                    </svg> -->
+                </div>
+            </div>
+
+            <div id="nav2">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#FFFFFF">
+                    <path
+                        d="M480-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM160-160v-112q0-34 17.5-62.5T224-378q62-31 126-46.5T480-440q66 0 130 15.5T736-378q29 15 46.5 43.5T800-272v112H160Zm80-80h480v-32q0-11-5.5-20T700-306q-54-27-109-40.5T480-360q-56 0-111 13.5T260-306q-9 5-14.5 14t-5.5 20v32Zm240-320q33 0 56.5-23.5T560-640q0-33-23.5-56.5T480-720q-33 0-56.5 23.5T400-640q0 33 23.5 56.5T480-560Zm0-80Zm0 400Z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#FFFFFF">
+                    <path
+                        d="M280-80q-33 0-56.5-23.5T200-160q0-33 23.5-56.5T280-240q33 0 56.5 23.5T360-160q0 33-23.5 56.5T280-80Zm400 0q-33 0-56.5-23.5T600-160q0-33 23.5-56.5T680-240q33 0 56.5 23.5T760-160q0 33-23.5 56.5T680-80ZM246-720l96 200h280l110-200H246Zm-38-80h590q23 0 35 20.5t1 41.5L692-482q-11 20-29.5 31T622-440H324l-44 80h480v80H280q-45 0-68-39.5t-2-78.5l54-98-144-304H40v-80h130l38 80Zm134 280h280-280Z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#FFFFFF">
+                    <path
+                        d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#FFFFFF">
+                    <path
+                        d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 294q122-112 181-203.5T720-552q0-109-69.5-178.5T480-800q-101 0-170.5 69.5T240-552q0 71 59 162.5T480-186Zm0 106Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Zm0-480Z" />
+                </svg>
+
+            </div>
+        </div>
+    </nav>
+    <div id="container">
+        <a href=""><button>Discover now</button></a>
+        <div id="call">
+            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000">
+                <path
+                    d="M798-120q-125 0-247-54.5T329-329Q229-429 174.5-551T120-798q0-18 12-30t30-12h162q14 0 25 9.5t13 22.5l26 140q2 16-1 27t-11 19l-97 98q20 37 47.5 71.5T387-386q31 31 65 57.5t72 48.5l94-94q9-9 23.5-13.5T670-390l138 28q14 4 23 14.5t9 23.5v162q0 18-12 30t-30 12ZM241-600l66-66-17-94h-89q5 41 14 81t26 79Zm358 358q39 17 79.5 27t81.5 13v-88l-94-19-67 67ZM241-600Zm358 358Z" />
+            </svg>
+        </div>
+    </div>
+    <div id="section1">
+        <div>
+            <h1>Find Your BMW.</h1>
+        </div>
+        <div id="sec">
+            <div id="box1" class="b">
+                <svg xmlns="http://www.w3.org/2000/svg" height="65px" viewBox="0 -960 960 960" width="65px"
+                    fill="#000000">
+                    <path
+                        d="M160-240v-200 200ZM80-440l84-240q6-18 21.5-29t34.5-11h183q-3 20-3 40t3 40H234l-42 120h259q17 24 38 44.5t47 35.5H160v200h560v-163q21-3 41-9t39-15v307q0 17-11.5 28.5T760-80h-40q-17 0-28.5-11.5T680-120v-40H200v40q0 17-11.5 28.5T160-80h-40q-17 0-28.5-11.5T80-120v-320Zm540 160q25 0 42.5-17.5T680-340q0-25-17.5-42.5T620-400q-25 0-42.5 17.5T560-340q0 25 17.5 42.5T620-280Zm-360 0q25 0 42.5-17.5T320-340q0-25-17.5-42.5T260-400q-25 0-42.5 17.5T200-340q0 25 17.5 42.5T260-280Zm420-200q-83 0-141.5-58.5T480-680q0-82 58-141t142-59q83 0 141.5 58.5T880-680q0 83-58.5 141.5T680-480Zm-20-160h40v-160h-40v160Zm20 80q8 0 14-6t6-14q0-8-6-14t-14-6q-8 0-14 6t-6 14q0 8 6 14t14 6Z" />
+                </svg>
+                <h3>Find a new car.</h3>
+                <div id="search_know">
+                    Search Know
+                </div>
+            </div>
+            <div id="box2" class="b">
+                <svg xmlns="http://www.w3.org/2000/svg" height="65px" viewBox="0 -960 960 960" width="65px"
+                    fill="#000000">
+                    <path
+                        d="M160-240v-200 200ZM80-440l84-240q6-18 21.5-29t34.5-11h183q-3 20-3 40t3 40H234l-42 120h259q17 24 38 44.5t47 35.5H160v200h560v-163q21-3 41-9t39-15v307q0 17-11.5 28.5T760-80h-40q-17 0-28.5-11.5T680-120v-40H200v40q0 17-11.5 28.5T160-80h-40q-17 0-28.5-11.5T80-120v-320Zm540 160q25 0 42.5-17.5T680-340q0-25-17.5-42.5T620-400q-25 0-42.5 17.5T560-340q0 25 17.5 42.5T620-280Zm-360 0q25 0 42.5-17.5T320-340q0-25-17.5-42.5T260-400q-25 0-42.5 17.5T200-340q0 25 17.5 42.5T260-280Zm420-200q-83 0-141.5-58.5T480-680q0-82 58-141t142-59q83 0 141.5 58.5T880-680q0 83-58.5 141.5T680-480Zm-20-160h40v-160h-40v160Zm20 80q8 0 14-6t6-14q0-8-6-14t-14-6q-8 0-14 6t-6 14q0 8 6 14t14 6Z" />
+                </svg>
+                <h3>Book a test drive.</h3>
+                <div id="search_know">
+                    Request a test drive.
+                </div>
+            </div>
+            <div id="box3" class="b">
+                <svg xmlns="http://www.w3.org/2000/svg" height="65px" viewBox="0 -960 960 960" width="65px"
+                    fill="#000000">
+                    <path
+                        d="M160-240v-200 200ZM80-440l84-240q6-18 21.5-29t34.5-11h183q-3 20-3 40t3 40H234l-42 120h259q17 24 38 44.5t47 35.5H160v200h560v-163q21-3 41-9t39-15v307q0 17-11.5 28.5T760-80h-40q-17 0-28.5-11.5T680-120v-40H200v40q0 17-11.5 28.5T160-80h-40q-17 0-28.5-11.5T80-120v-320Zm540 160q25 0 42.5-17.5T680-340q0-25-17.5-42.5T620-400q-25 0-42.5 17.5T560-340q0 25 17.5 42.5T620-280Zm-360 0q25 0 42.5-17.5T320-340q0-25-17.5-42.5T260-400q-25 0-42.5 17.5T200-340q0 25 17.5 42.5T260-280Zm420-200q-83 0-141.5-58.5T480-680q0-82 58-141t142-59q83 0 141.5 58.5T880-680q0 83-58.5 141.5T680-480Zm-20-160h40v-160h-40v160Zm20 80q8 0 14-6t6-14q0-8-6-14t-14-6q-8 0-14 6t-6 14q0 8 6 14t14 6Z" />
+                </svg>
+                <h3>Build your own.</h3>
+                <div id="search_know">
+                    Configure & Price
+                </div>
+            </div>
+
+
+        </div>
+
+    </div>
+    <div id="section2">
+        <video src="../BMW/Asset/bmw_video1.mp4" autoplay muted>
+            <source src="">
+        </video>
+        <div id="content">
+            <h4>The New</h4>
+            <h1>2</h1>
+            <h2>LEAVE BORING BEHIND.</h2>
+            <div id="skip">
+                Skip Boring
+            </div>
+        </div>
+    </div>
+    <div id="section3">
+        <img src="../BMW/Asset/bmw_section3.webp" alt="">
+        <div id="content">
+            <h2>LUXURY.FAST.FORWARD.</h2>
+            <h4>THE BMW 7 RANGE.</h4>
+            <div id="skip">
+                Discover now
+            </div>
+        </div>
+    </div>
+
+    <div id="section4">
+        <img src="../BMW/Asset/bmw_section4.webp" alt="">
+        <div id="content">
+            <h4>THE ALL - NEW</h4>
+            <h1>X3</h1>
+            <h2>MASTER EVERY MOVEMENT.</h2>
+            <div id="skip">
+                Discover now
+            </div>
+        </div>
+    </div>
+
+    <div id="section5">
+        <img src="../BMW/Asset/BMW_SECTION5.webp" alt="">
+        <div id="content">
+            <h4>THE</h4>
+            <h1>iX1</h1>
+            <h2>LONG WHEEL BASE</h2>
+            <h2 style="top: 260px;">DOMINATE EVERYDAY. YOUR WAY.</h2>
+            <div id="skip">
+                Know more
+            </div>
+        </div>
+    </div>
+
+    <div id="section6">
+        <div id="part1">
+            <img src="../BMW/Asset/bmw_section6.webp" alt="">
+        </div>
+        <div id="content">
+            <h1>BMW Special Offers.</h1>
+            <p>Monthly EMI starting from Rs.32,222*/Month. Check Out similar BMW finance <br>
+                offers available across the BMW range.</p>
+            <div><b>Know More</b></div>
+            <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="16px" fill="#1f1f1f">
+                <path d="m288-96-68-68 316-316-316-316 68-68 384 384L288-96Z" />
+            </svg>
+        </div>
+    </div>
+    <footer>
+        <div id="section1">
+
+            <div id="part1">
+                <img src="../BMW/Asset/bmw_foot_img.webp" alt="">
+                <p>Stay up to date with the latest news from BMW</p>
+            </div>
+            <div id="part2">
+                <button>Sign up</button>
+                <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="16px"
+                    fill="#1f1f1f">
+                    <path d="m288-96-68-68 316-316-316-316 68-68 384 384L288-96Z" />
+                </svg>
+            </div>
+        </div>
+        <div id="section2">
+            <div id="box1">
+                <h1>Contact & Info</h1>
+                <ul type="none">
+                    <li>Customer support</li>
+                    <li>Online Genius[FAQ]</li>
+                    <li>Accicent Support</li>
+                    <li>Request for Offer</li>
+                </ul>
+
+                <h1 style="margin-top: 70px;">Experience BMW</h1>
+                <ul type="none">
+                    <li>About us</li>
+                    <li>BMW Careers</li>
+                    <li>BMW.com</li>
+                    <li>BMW Group</li>
+                    <li>BMW Chennai Plant</li>
+                </ul>
+
+            </div>
+
+            <div id="box2">
+                <h1>Assistance & Services</h1>
+                <ul type="none">
+                    <li>Book a Service Appointment</li>
+                    <li>MY BMW App </li>
+                    <li>Connected Drive</li>
+                    <li>Warranties</li>
+                    <li>Remote Software Upgrades</li>
+                </ul>
+
+                <h1 style="margin-top: 70px;">Choose & Buy</h1>
+                <ul type="none">
+                    <li>Build your Own</li>
+                    <li>New Cars Search</li>
+                    <li>Pre-Book and Exclusive Editions</li>
+                    <li>BMW Financial Services</li>
+                    <li>Finance & Leasing</li>
+                    <li>BMW Offers</li>
+                    <li>Book a Test Drive</li>
+                </ul>
+
+            </div>
+            <div id="box3">
+                <h1>Models</h1>
+                <ul type="none">
+                    <li>BMW X series</li>
+                    <li>BMW 7 series</li>
+                    <li>BMW 5 series</li>
+                    <li>BMW 3 series</li>
+                    <li>BMW 2 series</li>
+                    <li>BMW M series</li>
+                    <li>BMW Concept Cars</li>
+                    <li>BMW Protection Vehicles</li>
+                    <li>GKL Cars</li>
+                </ul>
+
+                <h1 style="margin-top: 70px;">BMW Electric Cars</h1>
+                <ul type="none">
+
+                    <li>BMW Electric Vehicles</li>
+                </ul>
+
+            </div>
+        </div>
+        <div id="section3">
+            <div id="logo">
+                <i class="fa-brands fa-facebook" style="color: blue;"></i>
+                <i class="fa-brands fa-instagram" style="color: rgb(240, 116, 136);"></i>
+                <i class="fa-brands fa-youtube" style="color: red;"></i>
+                <i class="fa-brands fa-linkedin" style="color: blue;"></i>
+                <i class="fa-brands fa-x-twitter"></i>                
+
+
+            </div>
+        </div>
+        <div id="section4">
+            <p>Copyright © BMW AG 2025</p>
+            <span>Legal Disclaimer/Imprint</span>
+            <span>Privacy Policy</span>
+            <span>Cookie Policy</span>
+            <span>Contact Us</span>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;1,100&display=swap');        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: "Montserrat", sans-serif;
+        }
+
+        #container {
+            height: 500px;
+            width: 900px;
+            background-color: black;
+            margin: 100px auto;
+            display: flex;
+            padding-left: 20px;
+        }
+
+        #c1 {
+            height: 400px;
+            width: 200px;
+            /* background-color: red; */
+            border-radius: 20px;
+            position: relative;
+            left: 20px;
+            top: 50px;
+        }
+
+        #c2 {
+            height: 400px;
+            width: 200px;
+            /* background-color: green; */
+            border-radius: 20px;
+            position: relative;
+            left: 30px;
+            top: 50px;
+        }
+
+        #c3 {
+            height: 400px;
+            width: 200px;
+            /* background-color: yellow; */
+            border-radius: 20px;
+            position: relative;
+            left: 40px;
+            top: 50px;
+        }
+
+        #c4 {
+            height: 400px;
+            width: 200px;
+            /* background-color: orange; */
+            border-radius: 20px;
+            position: relative;
+            left: 50px;
+            top: 50px;
+        }
+
+        #c1>#r1 {
+            height: 250px;
+            width: 200px;
+            background-color: rgb(87, 87, 241);
+            border-radius: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        #c1>#r1 img {
+            height: 60px;
+            width: 60px;
+            border-radius: 50%;
+            position: relative;
+            top: 30px;
+            left: 20px;
+            border: 2px solid white;
+        }
+
+        #c1>#r1 h6 {
+            color: white;
+            position: relative;
+            top: 50px;
+            left: 20px;
+        }
+
+        #c1>#r1 h1 {
+            color: white;
+            position: relative;
+            top: 50px;
+            left: 20px;
+        }
+
+        #c1>#r2 {
+            height: 190px;
+            width: 200px;
+            background-color: rgb(61, 61, 134);
+            position: relative;
+            bottom: 40px;
+            border-radius: 20px;
+            color: rgb(117, 109, 109);
+        }
+
+        #c1>#r2 h6 {
+            position: relative;
+            font-size: 14px;
+            top: 40px;
+            left: 20px;
+            padding-top: 15px;
+        }
+
+        /* For column 2 */
+
+        #c2>#r1 {
+            height: 180px;
+            width: 200px;
+            /* background-color: red; */
+            border-radius: 20px;
+
+        }
+
+        #c2>#r1 #s1 {
+            height: 60px;
+            width: 200px;
+            background-color: orange;
+            border-radius: 20px;
+
+        }
+
+        #c2>#r1 #s2 {
+            height: 150px;
+            width: 200px;
+            border-radius: 20px;
+            position: relative;
+            background-color: rgb(61, 61, 134);
+            bottom: 30px;
+            color: white;
+        }
+
+        #c2>#r1>#s2 h4 {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+
+        #c2>#r1>#s2 i {
+            position: absolute;
+            top: 25px;
+            left: 150px;
+        }
+
+        #c2>#r1>#s2 h1 {
+            position: absolute;
+            top: 50px;
+            font-size: 50px;
+            left: 20px;
+
+        }
+
+        #c2>#r1>#s2 h6 {
+            color: rgb(171, 171, 239);
+            position: absolute;
+            top: 110px;
+            left: 20px;
+        }
+
+        /* for Column 2 row 2 */
+        #c2>#r2 {
+            height: 180px;
+            width: 200px;
+            /* background-color: red; */
+            border-radius: 20px;
+            position: relative;
+            top: 40px;
+        }
+
+        #c2>#r2 #s1 {
+            height: 60px;
+            width: 200px;
+            background-color: rgb(74, 175, 15);
+            border-radius: 20px;
+
+        }
+
+        #c2>#r2 #s2 {
+            height: 150px;
+            width: 200px;
+            border-radius: 20px;
+            position: relative;
+            background-color: rgb(61, 61, 134);
+            bottom: 30px;
+            color: white;
+        }
+
+        #c2>#r2>#s2 h4 {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+
+        #c2>#r2>#s2 i {
+            position: absolute;
+            top: 25px;
+            left: 150px;
+        }
+
+        #c2>#r2>#s2 h1 {
+            position: absolute;
+            top: 50px;
+            font-size: 50px;
+            left: 20px;
+
+        }
+
+        #c2>#r2>#s2 h6 {
+            color: rgb(171, 171, 239);
+            position: absolute;
+            top: 110px;
+            left: 20px;
+        }
+
+        /* for column 3 */
+        #c3>#r1 {
+            height: 180px;
+            width: 200px;
+            /* background-color: red; */
+            border-radius: 20px;
+
+        }
+
+        #c3>#r1 #s1 {
+            height: 60px;
+            width: 200px;
+            background-color: rgb(0, 166, 231);
+            border-radius: 20px;
+
+        }
+
+        #c3>#r1 #s2 {
+            height: 150px;
+            width: 200px;
+            border-radius: 20px;
+            position: relative;
+            background-color: rgb(61, 61, 134);
+            bottom: 30px;
+            color: white;
+        }
+
+        #c3>#r1>#s2 h4 {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+
+        #c3>#r1>#s2 i {
+            position: absolute;
+            top: 25px;
+            left: 150px;
+        }
+
+        #c3>#r1>#s2 h1 {
+            position: absolute;
+            top: 50px;
+            font-size: 50px;
+            left: 20px;
+
+        }
+
+        #c3>#r1>#s2 h6 {
+            color: rgb(171, 171, 239);
+            position: absolute;
+            top: 110px;
+            left: 20px;
+        }
+
+        /* for Column  row 2 */
+        #c3>#r2 {
+            height: 180px;
+            width: 200px;
+            /* background-color: red; */
+            border-radius: 20px;
+            position: relative;
+            top: 40px;
+        }
+
+        #c3>#r2 #s1 {
+            height: 60px;
+            width: 200px;
+            background-color: rgb(151, 27, 209);
+            border-radius: 20px;
+
+        }
+
+        #c3>#r2 #s2 {
+            height: 150px;
+            width: 200px;
+            border-radius: 20px;
+            position: relative;
+            background-color: rgb(61, 61, 134);
+            bottom: 30px;
+            color: white;
+        }
+
+        #c3>#r2>#s2 h4 {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+
+        #c3>#r2>#s2 i {
+            position: absolute;
+            top: 25px;
+            left: 150px;
+        }
+
+        #c3>#r2>#s2 h1 {
+            position: absolute;
+            top: 50px;
+            font-size: 50px;
+            left: 20px;
+
+        }
+
+        #c3>#r2>#s2 h6 {
+            color: rgb(171, 171, 239);
+            position: absolute;
+            top: 110px;
+            left: 20px;
+        }
+
+        /* for column 4 */
+
+
+        #c4>#r1 {
+            height: 180px;
+            width: 200px;
+            /* background-color: red; */
+            border-radius: 20px;
+
+
+        }
+
+        #c4>#r1 #s1 {
+            height: 60px;
+            width: 200px;
+            background-color: rgb(255, 1, 86);
+            border-radius: 20px;
+
+        }
+
+        #c4>#r1 #s2 {
+            height: 150px;
+            width: 200px;
+            border-radius: 20px;
+            position: relative;
+            background-color: rgb(61, 61, 134);
+            bottom: 30px;
+            color: white;
+        }
+
+        #c4>#r1>#s2 h4 {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+
+        #c4>#r1>#s2 i {
+            position: absolute;
+            top: 25px;
+            left: 150px;
+        }
+
+        #c4>#r1>#s2 h1 {
+            position: absolute;
+            top: 50px;
+            font-size: 50px;
+            left: 20px;
+
+        }
+
+        #c4>#r1>#s2 h6 {
+            color: rgb(171, 171, 239);
+            position: absolute;
+            top: 110px;
+            left: 20px;
+        }
+
+        /* for Column 4  row 2 */
+        #c4>#r2 {
+            height: 180px;
+            width: 200px;
+            /* background-color: red; */
+            border-radius: 20px;
+            position: relative;
+            top: 40px;
+        }
+
+        #c4>#r2 #s1 {
+            height: 60px;
+            width: 200px;
+            background-color: rgb(211, 255, 33);
+            border-radius: 20px;
+
+        }
+
+        #c4>#r2 #s2 {
+            height: 150px;
+            width: 200px;
+            border-radius: 20px;
+            position: relative;
+            background-color: rgb(61, 61, 134);
+            bottom: 30px;
+            color: white;
+        }
+
+        #c4>#r2>#s2 h4 {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+
+        #c4>#r2>#s2 i {
+            position: absolute;
+            top: 25px;
+            left: 150px;
+        }
+
+        #c4>#r2>#s2 h1 {
+            position: absolute;
+            top: 50px;
+            font-size: 50px;
+            left: 20px;
+
+        }
+
+        #c4>#r2>#s2 h6 {
+            color: rgb(171, 171, 239);
+            position: absolute;
+            top: 110px;
+            left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <div id="c1">
+            <div id="r1">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.DnQq__W5pibltm9H65jDLQHaE8?pid=Api&P=0&h=180" alt="">
+                <h6>Report for</h6>
+                <h1>Jeremy Robson</h1>
+            </div>
+            <div id="r2">
+                <h6>Daily</h6>
+                <h6 style="color: white;">Weekly</h6>
+                <h6>Monthly</h6>
+            </div>
+        </div>
+
+        <!-- Column 2 -->
+
+        <div id="c2">
+            <div id="r1">
+                <div id="s1"> </div>
+                <div id="s2">
+                    <h4>work</h4>
+                    <i class="fa-solid fa-ellipsis"></i>
+                    <h1>32hrs</h1>
+                    <h6>Last Week-36hrs</h6>
+                </div>
+            </div>
+            <div id="r2">
+                <div id="s1"> </div>
+                <div id="s2">
+                    <h4>Exercise</h4>
+                    <i class="fa-solid fa-ellipsis"></i>
+                    <h1>4hrs</h1>
+                    <h6>Last Week-5hrs</h6>
+                </div>
+            </div>
+        </div>
+
+        <!-- column 3 -->
+
+        <div id="c3">
+            <div id="r1">
+                <div id="s1"> </div>
+                <div id="s2">
+                    <h4>Play</h4>
+                    <i class="fa-solid fa-ellipsis"></i>
+                    <h1>10hrs</h1>
+                    <h6>Last Week-8hrs</h6>
+                </div>
+            </div>
+            <div id="r2">
+                <div id="s1"> </div>
+                <div id="s2">
+                    <h4>Social</h4>
+                    <i class="fa-solid fa-ellipsis"></i>
+                    <h1>5hrs</h1>
+                    <h6>Last Week-10hrs</h6>
+                </div>
+            </div>
+
+            <!-- column 4 -->
+
+        </div>
+        <div id="c4">
+            <div id="r1">
+                <div id="s1"> </div>
+                <div id="s2">
+                    <h4>Study</h4>
+                    <i class="fa-solid fa-ellipsis"></i>
+                    <h1>4hrs</h1>
+                    <h6>Last Week 7hrs</h6>
+                </div>
+            </div>
+            <div id="r2">
+                <div id="s1"> </div>
+                <div id="s2">
+                    <h4>Self care</h4>
+                    <i class="fa-solid fa-ellipsis"></i>
+                    <h1>2hrs</h1>
+                    <h6>Last Week-2hrs</h6>
+                </div>
+            </div>
+        </div>
+
+        <!-- <div id="c3"></div>
+        <div id="c4"></div> -->
+    </div>
+</body>
+
+</html>

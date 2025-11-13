@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            width: 100vw;
+        }
+        #container{
+            height: 100%;
+            width: 100%;
+            display: grid;
+            /* background-color: red; */
+            grid-template-columns: repeat(4,1fr);
+            grid-template-rows: repeat(3,1fr);
+            /* border: 2px solid red; */
+            gap: 10px;
+        }
+        .item{
+            width: 100%;
+            border: 2px solid black;
+        }
+        .box1{
+            grid-row-start: 1;
+            grid-row-end: 4;
+            background-color: green;
+        }
+        .box2{
+            grid-column-start: 2;
+            grid-column-end: 4;
+            background-color: green;
+        }
+        .box3,.box5,.box7{
+           background-color: red;
+        }
+        .box4,.box8{
+            background-color: yellow;
+        }
+        .box6{
+            grid-row-start: 2;
+            grid-row-end: 4;
+            grid-column-start: 4;
+            grid-column-end: 5;
+            background-color:green;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div class="item box1">box1</div>
+        <div class="item box2">box2</div>
+        <div class="item box3">box3</div>
+        <div class="item box4">box4</div>
+        <div class="item box5">box5</div>
+        <div class="item box6">box6</div>
+        <div class="item box7">box7</div>
+        <div class="item box8">box8</div>
+        
+    </div>
+</body>
+</html>

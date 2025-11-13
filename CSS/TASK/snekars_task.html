@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;1,100&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            /* font-family:  "Montserrat", sans-serif; */
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        nav {
+            display: flex;
+            height: 80px;
+            width: 100%;
+            align-items: center;
+            border-bottom: 2px solid black;
+            padding: 20px 0;
+
+        }
+
+        nav:hover {
+            border-bottom: 2px solid rgb(253, 10, 115);
+        }
+
+        a {
+            color: black;
+            text-decoration: none;
+            margin-top: 4px;
+            padding-left: 40px;
+        }
+
+        h1 {
+            margin-left: 200px;
+        }
+
+        nav>img {
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            margin-left: 40px;
+        }
+
+        i {
+            margin-left: 550px;
+            color: black;
+            font-size: 30px;
+            margin-top: 10px;
+        }
+
+        #container {
+            height: 680px;
+            width: 100%;
+            /* background-color: red; */
+            display: flex;
+            align-items: center;
+            position: absolute;
+            margin:auto;
+        }
+
+        #container>#left_sec {
+            height: 600px;
+            width: 500px;
+            /* background-color: green; */
+            border-radius: 10px;
+            position: absolute;
+            left: 200px;
+        }
+
+        #container>#right_sec {
+            height: 600px;
+            width: 500px;
+            /* background-color: yellow; */
+            border-radius: 10px;
+            position: absolute;
+            left: 800px;
+        }
+
+        #container>#left_sec>img {
+            height: 400px;
+            width: 500px;
+            border-radius: 10px;
+
+        }
+
+        #container>#left_sec>#img {
+            display: flex;
+            justify-content: space-between;
+            position: absolute;
+            width: 100%;
+            /* background-color: blue;  */
+
+        }
+
+        #container>#left_sec>#img img {
+            border-radius: 10px;
+            height: 100px;
+            position: relative;
+            top: 20px;
+        }
+
+        #container>#right_sec h5 {
+            position: relative;
+            top: 70px;
+        }
+
+        #container>#right_sec h1 {
+            font-weight: bolder;
+            position: relative;
+            width: 400px;
+            top: 90px;
+            right: 203px;
+
+        }
+
+        #container>#right_sec p {
+            position: relative;
+            top: 120px;
+            width: 400px;
+        }
+
+        #container>#right_sec #price {
+            display: flex;
+            position: relative;
+            top: 150px;
+        }
+
+        #container>#right_sec h3 {
+            height: 25px;
+            width: 50px;
+            text-align: center;
+            background-color: black;
+            color: white;
+            border-radius: 5px;
+            position: relative;
+            top: 7px;
+            left: 10px;
+        }
+
+        #container>#right_sec h4 {
+            position: relative;
+            top: 160px;
+            text-decoration: line-through;
+        }
+
+        #container>#right_sec>#btns {
+            display: flex;
+            position: absolute;
+            top: 380px;
+        }
+
+        #container>#right_sec>#btns #b1 {
+            height: 50px;
+            width: 150px;
+            background-color: rgb(240, 240, 240);
+            border-radius: 10px;
+            display: flex;
+            color: orange;
+            font-size: 18px;
+            align-items: center;
+            justify-content: space-around;
+
+
+        }
+
+        #container>#right_sec>#btns #b2 {
+            height: 50px;
+            width: 200px;
+            background-color: rgb(247, 131, 37);
+            border-radius: 10px;
+            display: flex;
+            margin-left: 20px;
+
+        }
+
+        #container>#right_sec>#btns>#b2 i {
+            position: relative;
+            right: 500px;
+            font-size: 22px;
+            top: 5px;
+        }
+
+        #container>#right_sec>#btns>#b2 p {
+            height: 20px;
+            width: 80px;
+            position: absolute;
+            right: 30px;
+            top: 17px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div id="text"></div>
+            <h1>sneackers</h1>
+            <a href="">Collections</a>
+            <a href="">Men</a>
+            <a href="">Women</a>
+            <a href="">About</a>
+            <a href="">Contact</a>
+            <i class="fa-solid fa-cart-shopping"></i>
+            <img src="https://th.bing.com/th/id/OIP.tfOvEHoC27BUODsx5P7dXwHaLH?w=202&h=303&c=7&r=0&o=7&cb=12&pid=1.7&rm=3"
+                alt="">
+        </nav>
+    </header>
+    <div id="container">
+        <div id="left_sec">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.IzbLfSmAB6r4cEE37Oz6swAAAA?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3"
+                alt="">
+            <div id="img">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.XfyKqViFmk1WkfTxg1A0EgHaHa?cb=12&pid=ImgDet&w=203&h=203&c=7&o=7&rm=3"
+                    alt="">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.M--cHF9UiUdNVrAmHXMBMwHaHa?cb=12&pid=ImgDet&w=203&h=203&c=7&o=7&rm=3"
+                    alt="">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.K4AW2THjUae9nlewllPlRgHaHa?cb=12&pid=ImgDet&w=203&h=203&c=7&o=7&rm=3"
+                    alt="">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.yCEmFi15zZCkBtT6bBFvnAHaHa?cb=12&pid=ImgDet&w=203&h=203&c=7&o=7&rm=3"
+                    alt="">
+            </div>
+        </div>
+
+        <!-- Right Section -->
+
+        <div id="right_sec">
+            <h5>SNEAKER COMPANY</h5>
+            <h1>Fall Limited Edition Sneakers</h1>
+            <p>Thsese low-profile sneakers are your perfect casual wear companion.Featuring a durable rubber outer
+                sole,they'll withstand everything the weather can offer </p>
+            <div id="price">
+                <h2>$125.00</h2>
+                <h3>50%</h3>
+            </div>
+            <h4>$250.00</h4>
+            <div id="btns">
+                <div id="b1">
+                    <div>-</div>
+                    <div style="color: Black;">0</div>
+                    <div>+</div>
+                </div>
+                <div id="b2">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <p>Add to cart</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

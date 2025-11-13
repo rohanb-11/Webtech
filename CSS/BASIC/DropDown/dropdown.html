@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        nav {
+            height: 80px;
+            width: 100%;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            box-shadow: 2px 2px 8px red;
+
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+            font-size: 20px;
+
+        }
+
+        .dropdown_container:hover {
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-bottom: 3px solid blue;
+        }
+
+        .dropdown_box {
+            position: absolute;
+            top: 80px;
+            left: 210px;
+            height: 500px;
+            width: 1000px;
+            background-color: aqua;
+            display: none;
+        }
+
+        .dropdown_container:hover .dropdown_box {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="dropdown_container"><a href="">Home</a>
+            <div class="dropdown_box">
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JS</li>
+                </ul>
+            </div>
+        </div>
+        <div class="dropdown_container"><a href="">About</a>
+            <div class="dropdown_box"></div>
+        </div>
+        <div><a href="">Contact</a></div>
+        <div><a href="">Help</a></div>
+        <div><a href="">Register</a></div>
+    </nav>
+</body>
+
+</html>

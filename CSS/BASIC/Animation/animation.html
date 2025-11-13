@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box1{
+            position: absolute;
+            height: 100px;
+            width: 100px;
+            background-color: red;
+            animation-name: slidebar;
+            animation-duration: 4s;
+            animation-timing-function: linear;
+            /* animation-delay: 1s; */
+            animation-iteration-count: infinite;
+            border-radius: 50px 50px 0 0 ;
+        }
+        @keyframes slidebar{
+            /* from{
+                margin-top: 0px;
+                margin-left: 0px;
+            }
+            to{
+                margin-top: 0px;
+                margin-left: 400px;
+            } */
+             0%{
+                top: 0px;
+                left: 0px;
+                background-color: green
+             }
+             25%{
+                top: 0px;
+                left: 400px;
+                background-color: aqua;
+             }
+             50%{
+                top: 400px;
+                left: 400px;
+                background-color: rebeccapurple;
+             }
+             75%{
+                top: 400px;
+                left: 0px;
+                background-color: yellow;
+             }
+             100%{
+                top: 0px;
+                left: 0px;
+                background-color: crimson;
+             }
+        }
+    </style>
+</head>
+<body>
+    <div id="box1"></div>
+</body>
+</html>

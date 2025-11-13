@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #main{
+            height: 700px;
+            width: 1200px;
+            border: 2px solid black;
+            padding: 20px;
+        }
+
+        #car1{
+            background-color: red;
+                height: 200px;
+                width: 200px;
+                margin-top: 30px;
+        }
+        #car2{
+              background-color: green; 
+                height: 200px;
+                width: 200px;
+        }
+        #main:hover{
+
+            #car1{
+                transform:translateX(1200px);
+                transition-duration:5s;
+                transition-timing-function: ease-in-out;     
+            }
+
+            #car2{
+                transform:translateX(1200px);
+                transition-duration: 5s;
+                transition-timing-function:ease-in;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div id="car1">
+            
+        </div>
+        <div id="car2">
+             
+        </div>
+    </div>
+</body>
+</html>
